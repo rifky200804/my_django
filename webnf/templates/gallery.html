@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}My Gallery{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold display-6">Galeri Kegiatan</h2>
+        <p class="text-muted">Dokumentasi kegiatan dan proyek yang telah saya kerjakan.</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Project 1: IRIIS Dashboard -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="overflow-hidden">
+                    <img src="{% static 'images/iriis.png' %}" class="card-img-top gallery-img" alt="Dashboard IRIIS">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Dashboard IRIIS</h5>
+                    <div class="text-muted mb-2 small"><i class="bi bi-building"></i> PT Sigma Cipta Caraka</div>
+                    <p class="card-text text-muted small">
+                         Mengembangkan dan mengelola API untuk sistem Dashboard IRIIS menggunakan Golang. Mengimplementasikan logika backend yang kompleks dan mengoptimalkan kinerja aplikasi dengan PostgreSQL.
+                    </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                     <span class="badge bg-light text-dark border">Golang</span>
+                     <span class="badge bg-light text-dark border">PostgreSQL</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Project 2: Ilumni Dashboard -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="overflow-hidden">
+                    <img src="{% static 'images/ilumni.png' %}" class="card-img-top gallery-img" alt="Ilumni Dashboard">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Ilumni Dashboard</h5>
+                    <div class="text-muted mb-2 small"><i class="bi bi-building"></i> iLumniX Creative Studio</div>
+                    <p class="card-text text-muted small">
+                        Mengembangkan API menggunakan Express.js dengan MongoDB dan sistem backend menggunakan Laravel yang terhubung ke MySQL. Fokus pada arsitektur efisien, keamanan, dan skalabilitas.
+                    </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                     <span class="badge bg-light text-dark border">Express.js</span>
+                     <span class="badge bg-light text-dark border">Laravel</span>
+                     <span class="badge bg-light text-dark border">MongoDB</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 3: Student Registration -->
+        <div class="col-md-4">
+            <div class="card h-100">
+                <div class="overflow-hidden">
+                    <img src="{% static 'images/school.png' %}" class="card-img-top gallery-img" alt="Aplikasi Pendaftaran Siswa">
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Aplikasi Pendaftaran Siswa (PPDB)</h5>
+                    <div class="text-muted mb-2 small"><i class="bi bi-building"></i> PT. Hijau Solusi Utama</div>
+                    <p class="card-text text-muted small">
+                        Membuat Aplikasi Pendaftaran Siswa Baru untuk SMK INFORMATIKA UTAMA menggunakan Framework Laravel dan Database MySQL.
+                    </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3">
+                     <span class="badge bg-light text-dark border">Laravel</span>
+                     <span class="badge bg-light text-dark border">MySQL</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,122 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About Me - MyPortfolio{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row align-items-center g-5">
+        <!-- Left Side: Image -->
+        <div class="col-md-5 text-center">
+            <div class="profile-img-wrapper" style="box-shadow: none; background: transparent;">
+                <img src="{% static 'images/rifky_profile.jpg' %}" alt="Profile Picture" class="img-fluid rounded-circle shadow-lg" style="width: 300px; height: 300px; object-fit: cover; object-position: top;">
+            </div>
+        </div>
+        
+        <!-- Right Side: Content -->
+        <div class="col-md-7">
+            <h5 class="text-primary text-uppercase letter-spacing-2 fw-bold mb-2">Tentang Saya</h5>
+            <h1 class="display-5 fw-bold mb-4">Profil Lengkap</h1>
+            
+            <p class="text-secondary mb-4 lead" style="font-size: 1.1rem; text-align: justify;">
+                Saya adalah seorang <strong>Software Developer</strong> yang memiliki ketertarikan mendalam pada arsitektur perangkat lunak dan pengembangan aplikasi modern. Perjalanan saya di dunia teknologi dimulai sejak sekolah menengah dan terus berkembang melalui berbagai proyek industri yang menantang.
+            </p>
+            <p class="text-secondary mb-4" style="font-size: 1rem; text-align: justify;">
+                Saya memiliki keahlian khusus dalam membangun RESTful API yang aman dan cepat menggunakan <strong>Golang</strong> dan <strong>PHP (Laravel)</strong>. Selain kemampuan teknis, pengalaman saya aktif dalam kepengurusan <strong>OSIS</strong> selama bertahun-tahun telah membentuk saya menjadi pribadi yang disiplin, komunikatif, dan mampu bekerja sama dalam tim dengan baik. Saya percaya bahwa kode yang hebat tidak hanya tentang logika yang benar, tetapi juga tentang solusi yang dapat diandalkan oleh pengguna.
+            </p>
+
+            <!-- Work Experience Section -->
+            <h5 class="fw-bold mb-3 text-dark mt-5"><i class="bi bi-briefcase-fill me-2 text-primary"></i>Pengalaman Kerja</h5>
+            <div class="timeline mb-5">
+                <div class="border-start border-2 border-primary ps-4 mb-4 position-relative">
+                    <span class="position-absolute top-0 start-0 translate-middle bg-primary rounded-circle" style="width: 12px; height: 12px;"></span>
+                    <h6 class="fw-bold mb-1">Backend Developer</h6>
+                    <div class="text-muted small mb-2">PT Sigma Cipta Caraka | Terbaru</div>
+                    <p class="text-muted small mb-0">
+                        Bertanggung jawab atas pengembangan backend untuk <strong>Dashboard IRIIS</strong>. Mengimplementasikan layanan mikro menggunakan Golang dan mengelola database PostgreSQL untuk memastikan integritas data yang tinggi.
+                    </p>
+                </div>
+                <div class="border-start border-2 border-primary ps-4 mb-4 position-relative">
+                    <span class="position-absolute top-0 start-0 translate-middle bg-primary rounded-circle" style="width: 12px; height: 12px;"></span>
+                    <h6 class="fw-bold mb-1">Full Stack Developer</h6>
+                    <div class="text-muted small mb-2">iLumniX Creative Studio</div>
+                    <p class="text-muted small mb-0">
+                        Mengembangkan <strong>Ilumni Dashboard</strong>, sebuah sistem manajemen alumni yang komprehensif. Menggunakan Stack Laravel dan Express.js untuk menciptakan integrasi yang mulus antara frontend dan backend.
+                    </p>
+                </div>
+                <div class="border-start border-2 border-primary ps-4 position-relative">
+                    <span class="position-absolute top-0 start-0 translate-middle bg-primary rounded-circle" style="width: 12px; height: 12px;"></span>
+                    <h6 class="fw-bold mb-1">Web Developer Intern/Contract</h6>
+                    <div class="text-muted small mb-2">PT. Hijau Solusi Utama</div>
+                    <p class="text-muted small mb-0">
+                        Membangun <strong>Aplikasi PPDB (Pendaftaran Siswa Baru)</strong> untuk instansi pendidikan. Fokus pada user interface yang mudah digunakan dan sistem validasi backend yang ketat.
+                    </p>
+                </div>
+            </div>
+
+            <h5 class="fw-bold mb-3 text-dark mt-5"><i class="bi bi-mortarboard-fill me-2 text-primary"></i>Riwayat Pendidikan & Organisasi</h5>
+            <div class="table-responsive mb-5 shadow-sm rounded">
+                <table class="table table-hover table-bordered align-middle mb-0">
+                    <thead class="table-light">
+                        <tr class="text-center">
+                            <th scope="col" style="width: 15%;">Jenjang</th>
+                            <th scope="col" style="width: 30%;">Institusi</th>
+                            <th scope="col" style="width: 20%;">Tahun</th>
+                            <th scope="col">Pengalaman Organisasi & Prestasi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-center fw-bold">SMK</td>
+                            <td>SMK Informatika Utama</td>
+                            <td class="text-center text-muted">2019 - 2022</td>
+                            <td>
+                                <ul class="mb-0 ps-3 small">
+                                    <li><strong>Anggota OSIS Divisi IT:</strong> Mengelola aset teknologi sekolah dan mendukung kegiatan digital.</li>
+                                    <li>Aktif dalam klub pemrograman sekolah.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="text-center fw-bold">SMP</td>
+                            <td>SMP Utama</td>
+                            <td class="text-center text-muted">2016 - 2019</td>
+                            <td>
+                                <ul class="mb-0 ps-3 small">
+                                    <li><strong>Sekretaris OSIS:</strong> Mengurus administrasi dan surat-menyurat organisasi.</li>
+                                    <li><strong>Koordinator Kedisiplinan:</strong> Mengawasi ketertiban siswa selama kegiatan sekolah.</li>
+                                    <li>Siswa Berprestasi Akademik.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="text-center fw-bold">SD</td>
+                            <td>SDI Plus Darul Ulum</td>
+                            <td class="text-center text-muted">2010 - 2016</td>
+                            <td class="text-muted small fst-italic">Fokus pada fondasi akademik dasar.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mb-4">
+                <h6 class="fw-bold mb-3 text-dark">Keahlian Teknis</h6>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">Golang</span>
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">PHP</span>
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">JavaScript (Node.js)</span>
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">Python</span>
+                    <span class="badge bg-secondary bg-opacity-10 text-secondary px-3 py-2 rounded-pill">Laravel</span>
+                    <span class="badge bg-secondary bg-opacity-10 text-secondary px-3 py-2 rounded-pill">Django</span>
+                    <span class="badge bg-secondary bg-opacity-10 text-secondary px-3 py-2 rounded-pill">SQL (MySQL/PostgreSQL)</span>
+                </div>
+            </div>
+
+            <div class="d-flex gap-3 mt-4">
+                <a href="{% static 'file/CV - Muhammad Rifky Syiahbudin.pdf' %}" class="btn btn-primary rounded-pill px-4 py-2" download="CV - Muhammad Rifky Syiahbudin.pdf">Unduh CV Lengkap</a>
+                <a href="{% url 'gallery' %}" class="btn btn-outline-dark rounded-pill px-4 py-2">Lihat Portofolio</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

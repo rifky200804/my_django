@@ -1,0 +1,33 @@
+<div class="row">
+    <div class="col-md-12">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="{% url 'home' %}">
+                    <span class="bi bi-code-square me-2"></span>
+                    MyPortfolio
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link px-3 {% if request.resolver_match.url_name == 'home' %}active{% endif %}" href="{% url 'home' %}">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 {% if request.resolver_match.url_name == 'about' %}active{% endif %}" href="{% url 'about' %}">About Me</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 {% if request.resolver_match.url_name == 'gallery' %}active{% endif %}" href="{% url 'gallery' %}">Gallery</a>
+                        </li>
+                    </ul>
+                    <!-- <div class="ms-3">
+                         <a href="{% url 'about' %}" class="btn btn-primary rounded-pill px-4">Hubungi Saya</a>
+                    </div> -->
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>
+<!-- Scaffolding to prevent content from hiding behind fixed navbar -->
+<div style="height: 80px;"></div>
